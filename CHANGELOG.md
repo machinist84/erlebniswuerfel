@@ -2,7 +2,7 @@
 
 Alle nennenswerten Änderungen stehen hier. Die Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
-## 1.0.0 (noch nicht veröffentlicht)
+## 1.0.0 (27.12.2026)
 
 Erste öffentliche Fassung.
 
