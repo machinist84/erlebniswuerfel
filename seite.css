@@ -1,0 +1,6 @@
+/* Nur fuer die Beispielseite. Fuer den Einbau in deine eigene Seite brauchst du diese Datei nicht. */
+body{margin:0;font-family:"Work Sans",system-ui,sans-serif;line-height:1.5}
+body.hell{background:#f7f7f7;color:#262628}
+body.dunkel{background:#1b1b1d;color:#f7f7f7}
+main{max-width:1100px;margin:0 auto;padding:clamp(16px,4vw,48px)}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.1;margin:0 0 24px}
